@@ -3572,16 +3572,8 @@
 		(uuid "99c77cf2-8e1d-4bc9-84b9-86153402cb34")
 	)
 	(no_connect
-		(at 127.635 139.7)
-		(uuid "0deddd76-44e4-48d1-a641-6f9ad55b8114")
-	)
-	(no_connect
 		(at 127.635 101.6)
 		(uuid "129fb277-576f-4a10-a360-f61250b5715f")
-	)
-	(no_connect
-		(at 127.635 151.765)
-		(uuid "17e3c7a7-d4a1-4f32-9edb-9bb3cfc72782")
 	)
 	(no_connect
 		(at 127.635 91.44)
@@ -3594,10 +3586,6 @@
 	(no_connect
 		(at 167.005 17.78)
 		(uuid "23634efb-38e9-4275-866d-9664b18a7972")
-	)
-	(no_connect
-		(at 127.635 86.36)
-		(uuid "269877d2-4596-4f70-92b6-9c4327074f0f")
 	)
 	(no_connect
 		(at 127.635 156.21)
@@ -3618,14 +3606,6 @@
 	(no_connect
 		(at 127.635 158.115)
 		(uuid "512df1ae-5127-4555-9489-fca56b5153fa")
-	)
-	(no_connect
-		(at 127.635 76.2)
-		(uuid "5a4eec31-e42f-498a-8ce8-ec5e2d161043")
-	)
-	(no_connect
-		(at 127.635 83.82)
-		(uuid "76c9e8ef-ce22-46d6-acba-142596f4c3d5")
 	)
 	(no_connect
 		(at 127.635 137.16)
@@ -3684,14 +3664,6 @@
 		(uuid "be3992ec-865e-4a61-b488-aae769ef1203")
 	)
 	(no_connect
-		(at 127.635 88.9)
-		(uuid "cca714b8-f245-4f17-bdba-86945ccde399")
-	)
-	(no_connect
-		(at 127.635 160.02)
-		(uuid "ccf81e8c-a8f3-4da0-90e0-60b6a248fea6")
-	)
-	(no_connect
 		(at 127.635 142.24)
 		(uuid "d1976a8a-41be-46da-b8c6-0f216b4bfb5c")
 	)
@@ -3704,10 +3676,6 @@
 		(uuid "d929a2c8-3fb2-4e77-8fa6-d9e11775e705")
 	)
 	(no_connect
-		(at 127.635 99.06)
-		(uuid "de627fd3-40a1-40af-a0a2-27554464ec5b")
-	)
-	(no_connect
 		(at 127.635 96.52)
 		(uuid "ded69e9b-cc9d-447d-abc7-d61989118999")
 	)
@@ -3718,10 +3686,6 @@
 	(no_connect
 		(at 170.815 163.83)
 		(uuid "e52f47d3-67c8-4e7c-b2fb-6a822e5e16b9")
-	)
-	(no_connect
-		(at 127.635 104.14)
-		(uuid "f808212e-da68-4ceb-b067-751743243450")
 	)
 	(wire
 		(pts
@@ -3775,7 +3739,7 @@
 	)
 	(wire
 		(pts
-			(xy 113.03 57.15) (xy 127.635 57.15)
+			(xy 113.03 57.785) (xy 127.635 57.785)
 		)
 		(stroke
 			(width 0)
@@ -4035,16 +3999,6 @@
 	)
 	(wire
 		(pts
-			(xy 118.745 29.21) (xy 127.635 29.21)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5faca12e-9c60-4a46-b0a5-28858d795286")
-	)
-	(wire
-		(pts
 			(xy 219.075 87.63) (xy 200.66 87.63)
 		)
 		(stroke
@@ -4085,7 +4039,7 @@
 	)
 	(wire
 		(pts
-			(xy 113.03 60.96) (xy 127.635 60.96)
+			(xy 112.395 62.865) (xy 127.635 62.865)
 		)
 		(stroke
 			(width 0)
@@ -4525,7 +4479,7 @@
 	)
 	(wire
 		(pts
-			(xy 113.03 59.055) (xy 127.635 59.055)
+			(xy 113.03 60.325) (xy 127.635 60.325)
 		)
 		(stroke
 			(width 0)
@@ -5888,17 +5842,6 @@
 		)
 		(uuid "5697495a-3f99-415f-82ec-8e42c91143d1")
 	)
-	(hierarchical_label "ESTOP_3_SENSE"
-		(shape input)
-		(at 118.745 29.21 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "57980700-0379-4818-beaf-7249586484d6")
-	)
 	(hierarchical_label "HV_Relay"
 		(shape output)
 		(at 208.28 60.96 0)
@@ -5967,7 +5910,7 @@
 	)
 	(hierarchical_label "HV+_SENSE"
 		(shape input)
-		(at 113.03 60.96 180)
+		(at 112.395 62.865 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5989,7 +5932,7 @@
 	)
 	(hierarchical_label "MOTOR_SENSE"
 		(shape input)
-		(at 113.03 57.15 180)
+		(at 113.03 57.785 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6198,7 +6141,7 @@
 	)
 	(hierarchical_label "HV-_SENSE"
 		(shape input)
-		(at 113.03 59.055 180)
+		(at 113.03 60.325 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7024,7 +6967,7 @@
 			)
 		)
 		(pin "PC11" bidirectional
-			(at 127.635 57.15 180)
+			(at 127.635 57.785 180)
 			(uuid "ed29b45e-c6d2-4fa1-90ab-f0ab9b637f18")
 			(effects
 				(font
@@ -7054,7 +6997,7 @@
 			)
 		)
 		(pin "PD3" bidirectional
-			(at 127.635 59.055 180)
+			(at 127.635 60.325 180)
 			(uuid "a4f34cfe-28be-4bdb-af27-709683276d34")
 			(effects
 				(font
@@ -7464,7 +7407,7 @@
 			)
 		)
 		(pin "PD1" bidirectional
-			(at 127.635 60.96 180)
+			(at 127.635 62.865 180)
 			(uuid "e93e3c46-9847-4a3d-afb5-0483f4820e4d")
 			(effects
 				(font
@@ -7574,8 +7517,8 @@
 			)
 		)
 		(pin "PE4" bidirectional
-			(at 127.635 29.21 180)
-			(uuid "b84f134a-aa38-4707-be12-ab74527862b0")
+			(at 127.635 101.6 180)
+			(uuid "7f463403-caf6-4407-8b92-bfa65c9ecfb1")
 			(effects
 				(font
 					(size 1.27 1.27)
