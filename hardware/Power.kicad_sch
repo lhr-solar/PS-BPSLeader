@@ -942,6 +942,12 @@
 		(uuid "bd5f8594-d26a-400f-95c5-2955f7137946")
 	)
 	(junction
+		(at 34.925 63.5)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0765d538-c96b-4fca-947c-3ac3ed3639e0")
+	)
+	(junction
 		(at 169.545 129.54)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -988,12 +994,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d5903a8b-68c2-4d8d-b32e-72f5acc05492")
-	)
-	(junction
-		(at 34.925 63.5)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "e3c67c31-eddd-4834-bc8e-ec068b4c2f1e")
 	)
 	(junction
 		(at 177.165 121.92)
@@ -1779,6 +1779,28 @@
 				)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 70.485 126.365 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
+			(at 70.485 126.365 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "60081812-fc97-40ab-bfc8-ff5bf4d20ab5")
 		)
@@ -1800,10 +1822,10 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "0b0095e8-b99d-4f36-8fb8-d63d65478002")
 		(property "Reference" "TP1"
 			(at 80.01 41.1479 0)
@@ -1851,6 +1873,28 @@
 			)
 		)
 		(property "Description" ""
+			(at 78.105 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 78.105 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
 			(at 78.105 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -1984,6 +2028,28 @@
 				)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 37.465 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
+			(at 37.465 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "efe4c30c-dff5-40b0-ab1b-58d7e653252f")
 		)
@@ -2090,6 +2156,28 @@
 		)
 		(property "P/N" "LTST-C193TBKT-5A"
 			(at 53.34 126.365 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 53.34 126.365 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
+			(at 53.34 126.365 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2225,6 +2313,28 @@
 				)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 53.34 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
+			(at 53.34 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "adebde9d-2c10-40e5-afb9-8ff7222c3b6a")
 		)
@@ -2325,10 +2435,10 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "43cdd545-cca6-4eed-9f4c-c95cbe15882b")
 		(property "Reference" "TP2"
 			(at 227.33 48.7679 0)
@@ -2386,6 +2496,28 @@
 				)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 225.425 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
+			(at 225.425 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "8b92aeab-d151-488d-8ba8-94116181f78b")
 		)
@@ -2404,10 +2536,10 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "4e067740-b68e-403b-8b5d-d4d8e5543c08")
 		(property "Reference" "TP4"
 			(at 41.275 58.9279 0)
@@ -2455,6 +2587,28 @@
 			)
 		)
 		(property "Description" ""
+			(at 39.37 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 39.37 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
 			(at 39.37 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -2585,6 +2739,28 @@
 				)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 189.865 64.135 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
+			(at 189.865 64.135 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "46f19682-8c26-4b89-a0d7-6ff487354282")
 		)
@@ -2606,10 +2782,10 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "60db5860-d11d-4701-a0c2-9f8e2080d201")
 		(property "Reference" "TP5"
 			(at 180.34 59.5629 0)
@@ -2667,6 +2843,28 @@
 				)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 178.435 59.055 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
+			(at 178.435 59.055 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "2fbb41ba-752c-4a35-b84f-ac03aa0a9ac8")
 		)
@@ -2685,10 +2883,10 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "6b45445b-57cf-48af-a13b-53ec864f8a64")
 		(property "Reference" "TP6"
 			(at 179.07 106.5529 0)
@@ -2746,6 +2944,28 @@
 				)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 177.165 106.045 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
+			(at 177.165 106.045 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "da18f4e8-4a5c-4841-890e-693c98c6075d")
 		)
@@ -2764,10 +2984,10 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "6e806015-2f7a-44bb-b0e3-5a5f6c185396")
 		(property "Reference" "TP8"
 			(at 179.07 117.3479 0)
@@ -2825,6 +3045,28 @@
 				)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 177.165 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
+			(at 177.165 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "c3a9228e-2b65-4198-a86e-9dd774f34b23")
 		)
@@ -2843,10 +3085,10 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "8c46e996-e13a-47ef-b61c-5916aaa033bb")
 		(property "Reference" "TP3"
 			(at 36.83 58.9279 0)
@@ -2894,6 +3136,28 @@
 			)
 		)
 		(property "Description" ""
+			(at 34.925 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 34.925 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
 			(at 34.925 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -3016,6 +3280,28 @@
 				)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 37.465 126.365 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
+			(at 37.465 126.365 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "c65c7f53-aa7b-4ad7-957c-014954f6c561")
 		)
@@ -3037,10 +3323,10 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "93f2f75c-4ab7-4d09-8d4c-1eb95a97b670")
 		(property "Reference" "TP7"
 			(at 211.455 113.7921 0)
@@ -3088,6 +3374,28 @@
 			)
 		)
 		(property "Description" ""
+			(at 213.36 116.205 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 213.36 116.205 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
 			(at 213.36 116.205 0)
 			(hide yes)
 			(show_name no)
@@ -3199,6 +3507,28 @@
 				)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 169.545 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
+			(at 169.545 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "73723284-ecb0-4fa8-bad4-71514da39ef8")
 		)
@@ -3293,6 +3623,28 @@
 			)
 		)
 		(property "P/N" "RC0603FR-134K7L "
+			(at 169.545 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 169.545 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
 			(at 169.545 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -3419,6 +3771,28 @@
 			)
 		)
 		(property "P/N" "CRCW06031K00FKEI  "
+			(at 70.485 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 70.485 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
 			(at 70.485 118.11 0)
 			(hide yes)
 			(show_name no)

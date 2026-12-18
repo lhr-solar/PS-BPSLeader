@@ -885,10 +885,10 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "338894b0-73fc-4f99-ac23-3b00f6a2d1c1")
 		(property "Reference" "TP9"
 			(at 160.02 31.6229 0)
@@ -946,6 +946,28 @@
 				)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 157.48 31.115 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
+			(at 157.48 31.115 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "f389cb0b-6a8b-42fa-8bf5-62ea574f0914")
 		)
@@ -964,10 +986,10 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "43679d26-f15b-4afc-a343-68f8aec864d9")
 		(property "Reference" "TP10"
@@ -1025,6 +1047,28 @@
 				)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 74.295 32.385 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
+			(at 74.295 32.385 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "27190d88-a57f-434a-a268-5241a9dcf771")
 		)
@@ -1043,10 +1087,10 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "b88f4109-a75f-47a1-9961-82e30a4f0142")
 		(property "Reference" "TP11"
 			(at 160.02 44.3229 0)
@@ -1094,6 +1138,28 @@
 			)
 		)
 		(property "Description" ""
+			(at 158.115 43.815 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 158.115 43.815 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
 			(at 158.115 43.815 0)
 			(hide yes)
 			(show_name no)
@@ -1193,6 +1259,28 @@
 				)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 158.115 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
+			(at 158.115 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "3"
 			(uuid "44cbcb66-dc73-47f9-8df8-3160182614b2")
 		)
@@ -1217,10 +1305,10 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "d8500f57-fad0-43b7-b5b7-bc1ccbd61b60")
 		(property "Reference" "TP12"
@@ -1268,6 +1356,28 @@
 			)
 		)
 		(property "Description" ""
+			(at 74.295 45.085 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 74.295 45.085 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
 			(at 74.295 45.085 0)
 			(hide yes)
 			(show_name no)

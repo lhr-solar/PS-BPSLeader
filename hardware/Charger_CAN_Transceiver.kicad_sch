@@ -28567,6 +28567,28 @@
 				)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 85.725 76.835 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
+			(at 85.725 76.835 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "62490040-1afe-4ec9-9fdd-5ae650351c74")
 		)
@@ -28681,6 +28703,28 @@
 				)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 206.375 57.785 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
+			(at 206.375 57.785 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "3"
 			(uuid "f8aeff27-2385-46f7-be0a-fae24bcf9200")
 		)
@@ -28785,6 +28829,28 @@
 				)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 188.595 86.995 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
+			(at 188.595 86.995 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "86d33648-15d7-4302-99c9-26ba60e42db7")
 		)
@@ -28873,6 +28939,28 @@
 			)
 		)
 		(property "Description" "Jumper, 2-pole, open"
+			(at 227.965 86.995 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 227.965 86.995 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
 			(at 227.965 86.995 0)
 			(hide yes)
 			(show_name no)
@@ -29026,6 +29114,28 @@
 				)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 97.155 76.835 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
+			(at 97.155 76.835 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "85aa2bda-d2f7-4634-9149-c3a03f575c6e")
 		)
@@ -29153,6 +29263,28 @@
 			)
 		)
 		(property "Mouser Part Number" "-- mixed values --"
+			(at 74.295 76.835 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 74.295 76.835 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
 			(at 74.295 76.835 0)
 			(hide yes)
 			(show_name no)
@@ -29297,6 +29429,28 @@
 			)
 		)
 		(property "P/N" "MLASH168SB7104KTNA01"
+			(at 201.295 90.805 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 201.295 90.805 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
 			(at 201.295 90.805 0)
 			(hide yes)
 			(show_name no)
@@ -29460,6 +29614,28 @@
 				)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 123.825 73.025 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
+			(at 123.825 73.025 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "7"
 			(uuid "5ae7fc49-6119-4010-90ad-c1a26356fa4e")
 		)
@@ -29569,6 +29745,28 @@
 			)
 		)
 		(property "P/N" "CRCW060360R4FKEA"
+			(at 213.995 86.995 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 213.995 86.995 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
 			(at 213.995 86.995 90)
 			(hide yes)
 			(show_name no)

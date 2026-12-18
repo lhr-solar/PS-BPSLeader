@@ -1648,6 +1648,28 @@
 				)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 50.165 108.585 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
+			(at 50.165 108.585 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "a67a27e7-d093-4906-a208-19315e2944b7")
 		)
@@ -1728,6 +1750,28 @@
 			)
 		)
 		(property "P/N" "MLASU063SB7102KFNA01"
+			(at 85.725 79.375 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 85.725 79.375 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
 			(at 85.725 79.375 90)
 			(hide yes)
 			(show_name no)
@@ -1821,6 +1865,28 @@
 			)
 		)
 		(property "P/N" "TLV9002QDRQ1"
+			(at 183.515 85.725 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 183.515 85.725 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
 			(at 183.515 85.725 0)
 			(hide yes)
 			(show_name no)
@@ -1950,6 +2016,28 @@
 				)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 85.725 71.755 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
+			(at 85.725 71.755 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "780f0d2a-9864-4de3-a431-34937f81ee2e")
 		)
@@ -2041,6 +2129,28 @@
 			)
 		)
 		(property "LCSC P/N" "C14663"
+			(at 170.815 84.455 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 170.815 84.455 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
 			(at 170.815 84.455 0)
 			(hide yes)
 			(show_name no)
@@ -2152,6 +2262,28 @@
 				)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 67.945 103.505 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
+			(at 67.945 103.505 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "a4b971a8-7cd9-4fe8-9a69-82b811cbfe00")
 		)
@@ -2234,6 +2366,28 @@
 			)
 		)
 		(property "P/N" "576-SMF3.3"
+			(at 103.505 97.155 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 103.505 97.155 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
 			(at 103.505 97.155 90)
 			(hide yes)
 			(show_name no)
@@ -2345,6 +2499,28 @@
 				)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 66.675 66.675 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
+			(at 66.675 66.675 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "a5b95c28-2cb7-45cc-9f2f-7775a5a3d84a")
 		)
@@ -2436,6 +2612,28 @@
 			)
 		)
 		(property "LCSC P/N" "C25804"
+			(at 42.545 61.595 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 42.545 61.595 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
 			(at 42.545 61.595 90)
 			(hide yes)
 			(show_name no)
@@ -2547,6 +2745,28 @@
 				)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 86.995 111.125 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
+			(at 86.995 111.125 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "63b7b113-b2af-479c-be31-b560946b2250")
 		)
@@ -2629,6 +2849,28 @@
 			)
 		)
 		(property "P/N" "576-SMF3.3"
+			(at 108.585 60.325 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 108.585 60.325 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
 			(at 108.585 60.325 90)
 			(hide yes)
 			(show_name no)
@@ -2731,6 +2973,28 @@
 				)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 108.585 67.945 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
+			(at 108.585 67.945 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "b679f286-3bd4-4dcd-b20a-a2040d480864")
 		)
@@ -2812,6 +3076,28 @@
 			)
 		)
 		(property "P/N" "TLV9002QDRQ1"
+			(at 84.455 64.135 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 84.455 64.135 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
 			(at 84.455 64.135 0)
 			(hide yes)
 			(show_name no)
@@ -2921,6 +3207,28 @@
 			)
 		)
 		(property "P/N" "TLV9002QDRQ1"
+			(at 85.725 100.965 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 85.725 100.965 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
 			(at 85.725 100.965 0)
 			(hide yes)
 			(show_name no)
@@ -3041,6 +3349,28 @@
 				)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 103.505 104.775 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
+			(at 103.505 104.775 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "d7d5e575-83a5-4d53-928e-429d43fe5eb3")
 		)
@@ -3132,6 +3462,28 @@
 			)
 		)
 		(property "LCSC P/N" "C25804"
+			(at 46.99 71.755 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 46.99 71.755 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
 			(at 46.99 71.755 90)
 			(hide yes)
 			(show_name no)
@@ -3243,6 +3595,28 @@
 				)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 45.085 98.425 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
+			(at 45.085 98.425 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "fc6c3b80-06ea-4679-ab7d-94c97372b496")
 		)
@@ -3323,6 +3697,28 @@
 			)
 		)
 		(property "P/N" "MLASU063SB7102KFNA01"
+			(at 86.995 118.745 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 86.995 118.745 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
 			(at 86.995 118.745 90)
 			(hide yes)
 			(show_name no)

@@ -7399,6 +7399,28 @@
 				)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 239.395 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
+			(at 239.395 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "7"
 			(uuid "032af27b-a9b0-4b9d-9083-09af1ca26e4e")
 		)
@@ -7438,12 +7460,12 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "04bd7a7a-ac54-4f7a-9a43-62ae1f312519")
-		(property "Reference" "TP15"
+		(property "Reference" "TP14"
 			(at 189.865 62.7379 0)
 			(hide yes)
 			(show_name no)
@@ -7499,13 +7521,35 @@
 				)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 187.96 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
+			(at 187.96 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "a84d6ed6-fa52-4833-b57d-6592f32b7619")
 		)
 		(instances
 			(project "PS-BPSLeader"
 				(path "/d4a4ed4f-0983-4aef-b212-0e3284ab3963/5da56964-fa04-4fec-bdfe-c6acfeda5c9a/6d3ad40f-d44b-42e3-8655-42f54ce44d73/7b2cd59c-35c3-4a6d-b17d-fdbdb5c613b6"
-					(reference "TP15")
+					(reference "TP14")
 					(unit 1)
 				)
 			)
@@ -7597,6 +7641,28 @@
 				)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 252.095 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
+			(at 252.095 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "2ce36519-a588-4f98-8cb2-976da96f13b3")
 		)
@@ -7678,6 +7744,28 @@
 			)
 		)
 		(property "P/N" "CR0603-FX-2002ELF "
+			(at 177.8 63.5 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 177.8 63.5 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
 			(at 177.8 63.5 90)
 			(hide yes)
 			(show_name no)
@@ -7780,6 +7868,28 @@
 				)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 74.295 120.015 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
+			(at 74.295 120.015 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "e1939f3c-50b2-4f1e-af7c-1e9d47372c63")
 		)
@@ -7861,6 +7971,28 @@
 			)
 		)
 		(property "P/N" "0603WAF1000T5E"
+			(at 161.925 46.99 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 161.925 46.99 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
 			(at 161.925 46.99 90)
 			(hide yes)
 			(show_name no)
@@ -7962,6 +8094,28 @@
 				)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 128.905 159.385 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
+			(at 128.905 159.385 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "03684630-1dd9-4cb5-8e72-7d4ce5445156")
 		)
@@ -7986,12 +8140,12 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "46570c18-b8c9-4126-bfe1-740fe36f1746")
-		(property "Reference" "TP16"
+		(property "Reference" "TP15"
 			(at 112.395 117.9829 0)
 			(hide yes)
 			(show_name no)
@@ -8047,13 +8201,35 @@
 				)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 110.49 117.475 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
+			(at 110.49 117.475 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "9391bf30-58ea-4a2e-b8dc-646182756625")
 		)
 		(instances
 			(project "PS-BPSLeader"
 				(path "/d4a4ed4f-0983-4aef-b212-0e3284ab3963/5da56964-fa04-4fec-bdfe-c6acfeda5c9a/6d3ad40f-d44b-42e3-8655-42f54ce44d73/7b2cd59c-35c3-4a6d-b17d-fdbdb5c613b6"
-					(reference "TP16")
+					(reference "TP15")
 					(unit 1)
 				)
 			)
@@ -8138,6 +8314,28 @@
 			)
 		)
 		(property "LCSC P/N" "C15849"
+			(at 172.085 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 172.085 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
 			(at 172.085 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -8239,6 +8437,28 @@
 				)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 196.215 34.29 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
+			(at 196.215 34.29 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "c28896b8-b367-4921-a36c-6fdf85437cae")
 		)
@@ -8260,12 +8480,12 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "5b251809-ed6b-457b-b3ad-bac2e52f6884")
-		(property "Reference" "TP18"
+		(property "Reference" "TP17"
 			(at 108.585 148.7171 0)
 			(hide yes)
 			(show_name no)
@@ -8321,13 +8541,35 @@
 				)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 110.49 149.225 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
+			(at 110.49 149.225 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "3679347e-810d-49df-a783-487249f5fc66")
 		)
 		(instances
 			(project "PS-BPSLeader"
 				(path "/d4a4ed4f-0983-4aef-b212-0e3284ab3963/5da56964-fa04-4fec-bdfe-c6acfeda5c9a/6d3ad40f-d44b-42e3-8655-42f54ce44d73/7b2cd59c-35c3-4a6d-b17d-fdbdb5c613b6"
-					(reference "TP18")
+					(reference "TP17")
 					(unit 1)
 				)
 			)
@@ -8339,10 +8581,10 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "637e6ad3-0ad9-435c-98c3-353f06ccd4f7")
 		(property "Reference" "TP13"
 			(at 185.42 29.7179 0)
@@ -8390,6 +8632,28 @@
 			)
 		)
 		(property "Description" ""
+			(at 183.515 29.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 183.515 29.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
 			(at 183.515 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -8499,6 +8763,28 @@
 				)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 178.435 46.99 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
+			(at 178.435 46.99 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "926c02a2-4263-4e33-80ba-6f37abc03396")
 		)
@@ -8581,6 +8867,28 @@
 			)
 		)
 		(property "P/N" "576-SMF3.3"
+			(at 221.615 46.99 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 221.615 46.99 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
 			(at 221.615 46.99 90)
 			(hide yes)
 			(show_name no)
@@ -8693,6 +9001,28 @@
 				)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 196.215 40.64 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
+			(at 196.215 40.64 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "36b97a21-8cdf-4838-a004-fe6aed1d9925")
 		)
@@ -8786,6 +9116,28 @@
 				)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 110.49 126.365 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
+			(at 110.49 126.365 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "30365c4b-53b6-466c-bc1c-8767a5f11e14")
 		)
@@ -8868,6 +9220,28 @@
 			)
 		)
 		(property "P/N" "1053091102"
+			(at 74.295 133.985 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 74.295 133.985 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
 			(at 74.295 133.985 0)
 			(hide yes)
 			(show_name no)
@@ -8980,6 +9354,28 @@
 				)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 178.435 54.61 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
+			(at 178.435 54.61 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "3a0982b7-38a7-4a3f-ac28-059c088edb3b")
 		)
@@ -9072,6 +9468,28 @@
 				)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 221.615 54.61 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
+			(at 221.615 54.61 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "e46c2928-93b4-464f-a3c3-9da92ae34efa")
 		)
@@ -9093,12 +9511,12 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "b188a16b-ec70-42a5-a64d-0bfa5177be3c")
-		(property "Reference" "TP17"
+		(property "Reference" "TP16"
 			(at 128.27 129.4129 0)
 			(hide yes)
 			(show_name no)
@@ -9154,13 +9572,35 @@
 				)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 126.365 128.905 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
+			(at 126.365 128.905 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "072388c0-4003-403d-af47-77f7926a6eda")
 		)
 		(instances
 			(project "PS-BPSLeader"
 				(path "/d4a4ed4f-0983-4aef-b212-0e3284ab3963/5da56964-fa04-4fec-bdfe-c6acfeda5c9a/6d3ad40f-d44b-42e3-8655-42f54ce44d73/7b2cd59c-35c3-4a6d-b17d-fdbdb5c613b6"
-					(reference "TP17")
+					(reference "TP16")
 					(unit 1)
 				)
 			)
@@ -9234,6 +9674,28 @@
 			)
 		)
 		(property "P/N" "TLV9002QDRQ1"
+			(at 257.175 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 257.175 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
 			(at 257.175 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -9353,6 +9815,28 @@
 				)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 193.675 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
+			(at 193.675 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "7"
 			(uuid "2421449c-7da6-4eb3-a799-c4723967d6f7")
 		)
@@ -9452,6 +9936,28 @@
 			)
 		)
 		(property "P/N" "CR0603-FX-2002ELF "
+			(at 177.8 71.12 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 177.8 71.12 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
 			(at 177.8 71.12 90)
 			(hide yes)
 			(show_name no)
@@ -9566,6 +10072,28 @@
 				)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 110.49 140.335 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
+			(at 110.49 140.335 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "c79ea9f3-cfb8-446a-acb7-7898249dd434")
 		)
@@ -9587,12 +10115,12 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "c80f8b68-e27b-4309-bd2b-55245e19bef8")
-		(property "Reference" "TP14"
+		(property "Reference" "TPr1"
 			(at 234.95 46.2279 0)
 			(hide yes)
 			(show_name no)
@@ -9648,13 +10176,35 @@
 				)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 233.045 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
+			(at 233.045 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "76c286eb-9b46-461b-bf09-0a7a8427590e")
 		)
 		(instances
 			(project "PS-BPSLeader"
 				(path "/d4a4ed4f-0983-4aef-b212-0e3284ab3963/5da56964-fa04-4fec-bdfe-c6acfeda5c9a/6d3ad40f-d44b-42e3-8655-42f54ce44d73/7b2cd59c-35c3-4a6d-b17d-fdbdb5c613b6"
-					(reference "TP14")
+					(reference "TPr1")
 					(unit 1)
 				)
 			)
@@ -9739,6 +10289,28 @@
 			)
 		)
 		(property "LCSC P/N" "C15849"
+			(at 183.515 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 183.515 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
 			(at 183.515 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -9840,6 +10412,28 @@
 				)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 161.925 54.61 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
+			(at 161.925 54.61 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "761cf164-cb12-4d4d-937c-20cb97938b52")
 		)
@@ -9924,6 +10518,28 @@
 			)
 		)
 		(property "P/N" "1053071204"
+			(at 149.225 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 149.225 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
 			(at 149.225 66.04 0)
 			(hide yes)
 			(show_name no)
