@@ -29,25 +29,26 @@ D6,RGB_LED,1,RGB_LED,C264519
 D7,D_SMB,1,SMBJ15CA,C669039
 D8,SODFL5026X125N,1,SMAF4758A,C183490
 F1,Fuse-3557-2,1,5A,C3205238
-"FAN1, FAN2",Molex_Nano-Fit_105309-xx04_1x04_P2.50mm_Vertical,2,Conn_01x04,
 "FB1, FB2",0603,2,FerriteBead,C2649096
 "IC1, IC2",TCAN3413DR,2,TCAN3413DR,C22433320
 IC3,LM74502DDFR,1,LM74502DDFR,C3236215
 IC4,SOP65P640X120-16N,1,BQ79600PWRQ1,C2869947 
 J1,Molex_Nano-Fit_105309-xx04_1x04_P2.50mm_Vertical,1,CAR CAN DEBUG,
-J10,SWD_Conn,1,SWD_Header,C17492485
-J12,Molex_Nano-Fit_105309-xx03_1x03_P2.50mm_Vertical,1,Shunt Breakout,
-J13,USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal,1,USB_C_Receptacle_USB2.0_16P,C3020560
-J15,Molex_Nano-Fit_105309-xx02_1x02_P2.50mm_Vertical,1,Discharge Vin,
-J16,Molex_Nano-Fit_105309-xx02_1x02_P2.50mm_Vertical,1,Charge Vin,
-J2,Molex_Nano-Fit_105314-xx10_2x05_P2.50mm_Horizontal,1,LVC CAN PASSTHROUGH,
-J3,Molex_Nano-Fit_105309-xx03_1x03_P2.50mm_Vertical,1,High Side Conn,
-J4,Molex_Nano-Fit_105309-xx04_1x04_P2.50mm_Vertical,1,ELCON CAN DEBUG,
-J5,Molex_Nano-Fit_105309-xx02_1x02_P2.50mm_Vertical,1,Low SIde Conn,
-J6,Molex_Nano-Fit_105314-xx06_2x03_P2.50mm_Horizontal,1,ESTOP Connector,
-J7,Molex_Nano-Fit_105310-xx12_2x06_P2.50mm_Vertical,1,Contactor Control,
-J8,Molex_Nano-Fit_105310-xx10_2x05_P2.50mm_Vertical,1,Voltage and Current Sense,
-J9,CONN_SFH11-xxxC-D05-ST-XX_SUL,1,LogicAnalyzer,
+J10,CONN_SFH11-xxxC-D05-ST-XX_SUL,1,LogicAnalyzer,
+J11,SWD_Conn,1,SWD_Header,C17492485
+J13,Molex_Nano-Fit_105309-xx03_1x03_P2.50mm_Vertical,1,Shunt Breakout,
+J14,Molex_Nano-Fit_105310-xx08_2x04_P2.50mm_Vertical,1,BMSL_FANS,
+J15,USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal,1,USB_C_Receptacle_USB2.0_16P,C3020560
+J17,Molex_Nano-Fit_105309-xx02_1x02_P2.50mm_Vertical,1,Discharge Vin,
+J18,Molex_Nano-Fit_105309-xx02_1x02_P2.50mm_Vertical,1,Charge Vin,
+J2,Molex_Nano-Fit_105314-xx10_2x05_P2.50mm_Horizontal,1,BMSL_CAN_PWR,
+J3,Molex_Nano-Fit_105309-xx03_1x03_P2.50mm_Vertical,1,BMSL_HIGH_SIDE,
+J4,Molex_Nano-Fit_105314-xx06_2x03_P2.50mm_Horizontal,1,BMSL_CARCAN,
+J5,Molex_Nano-Fit_105309-xx04_1x04_P2.50mm_Vertical,1,ELCON CAN DEBUG,
+J6,Molex_Nano-Fit_105309-xx02_1x02_P2.50mm_Vertical,1,BSML_LOW_SIDE,
+J7,Molex_Nano-Fit_105314-xx04_2x02_P2.50mm_Horizontal,1,BMSL_ESTOP,
+J8,Molex_Nano-Fit_105310-xx12_2x06_P2.50mm_Vertical,1,BMSL_CONTACTOR_CTRL,
+J9,Molex_Nano-Fit_105310-xx10_2x05_P2.50mm_Vertical,1,BMSL_VI_SENSE,
 "JP1, JP2",PinHeader_1x02_P2.54mm_Vertical,2,TRM,
 L1,XAL5050822MEC,1,8.2u,C5309356
 LED1,0603,1,ESTOP1,C84263

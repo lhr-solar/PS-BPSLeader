@@ -3729,6 +3729,16 @@
 	)
 	(wire
 		(pts
+			(xy 200.66 53.34) (xy 208.28 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1248f74e-22c7-4a66-95db-23efdedff29f")
+	)
+	(wire
+		(pts
 			(xy 200.66 125.73) (xy 213.36 125.73)
 		)
 		(stroke
@@ -3926,16 +3936,6 @@
 			(type default)
 		)
 		(uuid "48184332-a1ec-4522-b274-67c9d43c78ac")
-	)
-	(wire
-		(pts
-			(xy 200.66 55.88) (xy 208.28 55.88)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "48460996-6db2-4bff-aeb8-c3ae5fddd000")
 	)
 	(wire
 		(pts
@@ -5699,6 +5699,17 @@
 		)
 		(uuid "073b640f-214f-4e28-916d-302eb0821664")
 	)
+	(hierarchical_label "HV_Relay"
+		(shape output)
+		(at 208.28 58.42 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "0b96b2aa-db7f-472b-8bba-3d8277f50ba0")
+	)
 	(hierarchical_label "Motor+N"
 		(shape input)
 		(at 33.02 97.155 180)
@@ -5710,6 +5721,17 @@
 		)
 		(uuid "101d0b8e-6404-479b-a73c-548a929cd307")
 	)
+	(hierarchical_label "Motor_Relay"
+		(shape output)
+		(at 208.28 66.04 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "286070c8-162a-4332-8890-49f84c8fc832")
+	)
 	(hierarchical_label "FAN_SCL"
 		(shape bidirectional)
 		(at 209.55 72.39 0)
@@ -5720,6 +5742,17 @@
 			(justify left)
 		)
 		(uuid "31c4edb4-0574-45bd-8cf3-8a38ed904f1b")
+	)
+	(hierarchical_label "MOTOR_CTRL"
+		(shape input)
+		(at 208.28 60.96 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "3347d517-cdec-4dcf-afb2-a22288d93922")
 	)
 	(hierarchical_label "GND"
 		(shape input)
@@ -5798,39 +5831,6 @@
 		)
 		(uuid "4e655002-3731-4b3f-9c06-6385e59f4d96")
 	)
-	(hierarchical_label "Motor_Relay"
-		(shape output)
-		(at 208.28 63.5 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "4f6a8e51-87e4-49f1-b442-9967d3664303")
-	)
-	(hierarchical_label "HV-_CTRL"
-		(shape input)
-		(at 208.28 55.88 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "5107e0cb-bcde-4b8c-a155-39a313ce1646")
-	)
-	(hierarchical_label "HV+_CTRL"
-		(shape input)
-		(at 208.28 58.42 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "53eeeac1-d3df-40a9-9ca1-9df9862f5265")
-	)
 	(hierarchical_label "MCU_USB_D-"
 		(shape bidirectional)
 		(at 203.2 27.94 0)
@@ -5841,17 +5841,6 @@
 			(justify left)
 		)
 		(uuid "5697495a-3f99-415f-82ec-8e42c91143d1")
-	)
-	(hierarchical_label "HV_Relay"
-		(shape output)
-		(at 208.28 60.96 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "6c60898f-222f-479e-9c2a-0bbaf36c3a99")
 	)
 	(hierarchical_label "BMS_TX"
 		(shape bidirectional)
@@ -5896,6 +5885,17 @@
 			(justify left)
 		)
 		(uuid "7c9a9a93-c066-4bf5-9571-f09373963483")
+	)
+	(hierarchical_label "HV+_CTRL"
+		(shape input)
+		(at 208.28 53.34 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "88970480-b620-4f57-a8ec-da37ec1fcd34")
 	)
 	(hierarchical_label "BMS_TX"
 		(shape bidirectional)
@@ -6007,17 +6007,6 @@
 		)
 		(uuid "b0104327-7760-4712-b208-735a8eec549a")
 	)
-	(hierarchical_label "MOTOR_CTRL"
-		(shape input)
-		(at 208.28 66.04 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "b46cd591-bd42-41f2-b7ef-65148d88eb82")
-	)
 	(hierarchical_label "FAN_SDA"
 		(shape bidirectional)
 		(at 209.55 74.93 0)
@@ -6094,6 +6083,17 @@
 			(justify right)
 		)
 		(uuid "cc389411-d5e7-4aea-b451-8da0de6c6c92")
+	)
+	(hierarchical_label "HV-_CTRL"
+		(shape input)
+		(at 208.28 63.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "d69f5c7d-84a3-4e47-83bf-5b8afb06d322")
 	)
 	(hierarchical_label "SHUNT-"
 		(shape input)
@@ -6184,7 +6184,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6ec0b190-c613-4279-868c-c3199e618434")
-		(property "Reference" "J9"
+		(property "Reference" "J10"
 			(at 271.145 69.2149 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6318,7 +6318,7 @@
 		(instances
 			(project "PS-BPSLeader"
 				(path "/d4a4ed4f-0983-4aef-b212-0e3284ab3963/5da56964-fa04-4fec-bdfe-c6acfeda5c9a"
-					(reference "J9")
+					(reference "J10")
 					(unit 1)
 				)
 			)
@@ -6988,46 +6988,6 @@
 				(justify right)
 			)
 		)
-		(pin "PC11" bidirectional
-			(at 127.635 57.785 180)
-			(uuid "ed29b45e-c6d2-4fa1-90ab-f0ab9b637f18")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "PC12" bidirectional
-			(at 200.66 60.96 0)
-			(uuid "53ba4c4e-a426-46bc-8b43-5fafec361c29")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "PD2" bidirectional
-			(at 200.66 55.88 0)
-			(uuid "6494c3be-a58b-47d3-b0cc-dbc22cf4072c")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "PD3" bidirectional
-			(at 127.635 60.325 180)
-			(uuid "a4f34cfe-28be-4bdb-af27-709683276d34")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
 		(pin "PD4" bidirectional
 			(at 127.635 124.46 180)
 			(uuid "6b6c6b4f-a0f6-469d-808c-eb683e8bb6bb")
@@ -7418,26 +7378,6 @@
 				(justify right)
 			)
 		)
-		(pin "PD0" bidirectional
-			(at 200.66 58.42 0)
-			(uuid "cc9c80f6-87c9-4dab-9939-8cb82c033afd")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "PD1" bidirectional
-			(at 127.635 62.865 180)
-			(uuid "e93e3c46-9847-4a3d-afb5-0483f4820e4d")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
 		(pin "PD9" bidirectional
 			(at 200.66 144.78 0)
 			(uuid "9c3210a3-e8e6-435c-a69c-ec00b916df62")
@@ -7541,6 +7481,66 @@
 		(pin "PE4" bidirectional
 			(at 127.635 101.6 180)
 			(uuid "7f463403-caf6-4407-8b92-bfa65c9ecfb1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "PC11" bidirectional
+			(at 200.66 53.34 0)
+			(uuid "ad499d78-1e32-4381-adec-342647aa2f6c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "PC12" bidirectional
+			(at 127.635 62.865 180)
+			(uuid "fc632ca6-00cb-4b75-839e-bba6b49c49ee")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "PD0" bidirectional
+			(at 127.635 60.325 180)
+			(uuid "33798346-36ba-419f-a7d7-4166f1bb0130")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "PD1" bidirectional
+			(at 200.66 58.42 0)
+			(uuid "16c06c0d-d5d2-47e8-8111-d034c00ab47b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "PD2" bidirectional
+			(at 200.66 60.96 0)
+			(uuid "8799bcd0-36e0-4786-90b0-49a9e07c9e5a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "PD3" bidirectional
+			(at 127.635 57.785 180)
+			(uuid "42962825-934a-40dc-9c9c-2f9c1dd3867f")
 			(effects
 				(font
 					(size 1.27 1.27)
