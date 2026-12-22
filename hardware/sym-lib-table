@@ -5,4 +5,5 @@
 	(lib (name "lhrs_special") (type "KiCad") (uri "${KIPRJMOD}/KiCAD-Sharepoint/lhrs_special.kicad_sym") (options "") (descr ""))
 	(lib (name "lhrs_power") (type "KiCad") (uri "${KIPRJMOD}/KiCAD-Sharepoint/lhrs_power.kicad_sym") (options "") (descr ""))
 	(lib (name "lhrs_connectors") (type "KiCad") (uri "${KIPRJMOD}/KiCAD-Sharepoint/lhrs_connectors.kicad_sym") (options "") (descr ""))
+	(lib (name "BPSL_Libraries") (type "KiCad") (uri "${KIPRJMOD}/BPSL_Libraries") (options "") (descr ""))
 )

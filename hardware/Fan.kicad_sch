@@ -483,7 +483,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Connector_Generic:Conn_01x04"
+		(symbol "Connector_Generic:Conn_02x04_Counter_Clockwise"
 			(pin_names
 				(offset 1.016)
 				(hide yes)
@@ -494,7 +494,7 @@
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "J"
-				(at 0 5.08 0)
+				(at 1.27 5.08 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -503,8 +503,8 @@
 					)
 				)
 			)
-			(property "Value" "Conn_01x04"
-				(at 0 -7.62 0)
+			(property "Value" "Conn_02x04_Counter_Clockwise"
+				(at 1.27 -7.62 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -535,7 +535,7 @@
 					)
 				)
 			)
-			(property "Description" "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(property "Description" "Generic connector, double row, 02x04, counter clockwise pin numbering scheme (similar to DIP package numbering), script generated (kicad-library-utils/schlib/autogen/connector/)"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -557,7 +557,7 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "Connector*:*_1x??_*"
+			(property "ki_fp_filters" "Connector*:*_2x??_*"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -568,10 +568,10 @@
 					)
 				)
 			)
-			(symbol "Conn_01x04_1_1"
+			(symbol "Conn_02x04_Counter_Clockwise_1_1"
 				(rectangle
 					(start -1.27 3.81)
-					(end 1.27 -6.35)
+					(end 3.81 -6.35)
 					(stroke
 						(width 0.254)
 						(type default)
@@ -616,6 +616,50 @@
 				(rectangle
 					(start -1.27 -4.953)
 					(end 0 -5.207)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 3.81 2.667)
+					(end 2.54 2.413)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 3.81 0.127)
+					(end 2.54 -0.127)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 3.81 -2.413)
+					(end 2.54 -2.667)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 3.81 -4.953)
+					(end 2.54 -5.207)
 					(stroke
 						(width 0.1524)
 						(type default)
@@ -689,6 +733,78 @@
 						)
 					)
 					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 -5.08 180)
+					(length 3.81)
+					(name "Pin_5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 -2.54 180)
+					(length 3.81)
+					(name "Pin_6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 0 180)
+					(length 3.81)
+					(name "Pin_7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 2.54 180)
+					(length 3.81)
+					(name "Pin_8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1175,8 +1291,8 @@
 		(uuid "0442f230-41c5-488e-94f9-cb0bbf574b9f")
 	)
 	(rectangle
-		(start 86.106 115.57)
-		(end 106.172 121.92)
+		(start 17.78 78.74)
+		(end 37.592 85.09)
 		(stroke
 			(width 0)
 			(type default)
@@ -1188,7 +1304,7 @@
 	)
 	(rectangle
 		(start 106.172 78.74)
-		(end 193.04 121.8932)
+		(end 193.04 137.16)
 		(stroke
 			(width 0)
 			(type default)
@@ -1211,20 +1327,8 @@
 		(uuid "2250c0c7-fadd-4f4e-a8f4-1b8476634cd0")
 	)
 	(rectangle
-		(start 172.212 72.39)
-		(end 193.04 78.74)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "29af7338-f0b3-4cdd-812b-6c7bb6f477d9")
-	)
-	(rectangle
 		(start 17.78 78.74)
-		(end 106.172 121.92)
+		(end 106.172 146.685)
 		(stroke
 			(width 0)
 			(type default)
@@ -1235,8 +1339,8 @@
 		(uuid "85444d87-24a1-49a7-b8de-dfade362bf4f")
 	)
 	(rectangle
-		(start 167.64 116.84)
-		(end 193.04 121.92)
+		(start 106.045 78.74)
+		(end 131.445 83.82)
 		(stroke
 			(width 0)
 			(type default)
@@ -1292,7 +1396,7 @@
 	)
 	(text "Over-Voltage Flybacks"
 		(exclude_from_sim no)
-		(at 180.34 119.38 0)
+		(at 118.745 81.28 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1320,16 +1424,6 @@
 		)
 		(uuid "878c0570-d90e-4bb6-8a90-d7114098fc81")
 	)
-	(text "Fan Controller IC"
-		(exclude_from_sim no)
-		(at 182.88 76.2 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "8e434488-b620-4d00-905c-a8a250e26917")
-	)
 	(text "Fig 1-1"
 		(exclude_from_sim no)
 		(at 236.982 55.626 0)
@@ -1340,9 +1434,9 @@
 		)
 		(uuid "b27d84b8-e48d-43d4-8177-0b23f1a839ca")
 	)
-	(text "How many fans?"
+	(text "How many fans? 2\n"
 		(exclude_from_sim no)
-		(at 84.836 145.288 0)
+		(at 61.976 137.033 0)
 		(effects
 			(font
 				(size 1.905 1.905)
@@ -1353,7 +1447,7 @@
 	)
 	(text "Fan Connectors"
 		(exclude_from_sim no)
-		(at 95.758 119.126 0)
+		(at 27.178 82.296 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1398,32 +1492,32 @@
 		(uuid "f26f97a6-9e10-48e8-8214-f1474071f175")
 	)
 	(no_connect
-		(at 143.51 57.15)
-		(uuid "0336c453-d4b9-437d-ab55-03244a621817")
-	)
-	(no_connect
-		(at 143.51 46.99)
-		(uuid "46c24b5d-b7bf-482f-b0c0-478973931f1e")
-	)
-	(no_connect
-		(at 143.51 44.45)
-		(uuid "49b71207-5720-430b-82be-1af216ac87c8")
-	)
-	(no_connect
 		(at 143.51 41.91)
 		(uuid "80871749-0bbe-46e9-b3a4-6f11879a45b5")
-	)
-	(no_connect
-		(at 143.51 54.61)
-		(uuid "93eef667-c016-498d-ac09-8eb1b6d5d840")
 	)
 	(no_connect
 		(at 143.51 39.37)
 		(uuid "ae5a8c8f-b280-4037-848d-0859a4e32e5d")
 	)
+	(no_connect
+		(at 143.51 54.61)
+		(uuid "b6ac61a3-994f-4e26-a67b-ba05db43f32f")
+	)
+	(no_connect
+		(at 143.51 44.45)
+		(uuid "c8032e90-4d62-40b6-bffd-df1dff9764dd")
+	)
+	(no_connect
+		(at 143.51 46.99)
+		(uuid "e126626d-0bb2-4fc9-8008-8bea02fd290a")
+	)
+	(no_connect
+		(at 143.51 57.15)
+		(uuid "fa36c1a9-4ab3-4367-8d29-151c96191ef2")
+	)
 	(wire
 		(pts
-			(xy 64.77 101.6) (xy 80.01 101.6)
+			(xy 25.4 107.95) (xy 57.15 107.95)
 		)
 		(stroke
 			(width 0)
@@ -1463,7 +1557,7 @@
 	)
 	(wire
 		(pts
-			(xy 64.77 101.6) (xy 64.77 97.79)
+			(xy 25.4 107.95) (xy 25.4 104.14)
 		)
 		(stroke
 			(width 0)
@@ -1480,6 +1574,16 @@
 			(type default)
 		)
 		(uuid "0e412fac-1961-40e6-a6f0-a285f52d9e57")
+	)
+	(wire
+		(pts
+			(xy 139.7 120.015) (xy 139.7 125.095)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0f46c595-50c6-42d6-b7b4-2348501dd407")
 	)
 	(wire
 		(pts
@@ -1553,7 +1657,7 @@
 	)
 	(wire
 		(pts
-			(xy 25.4 101.6) (xy 25.4 97.79)
+			(xy 41.91 102.87) (xy 41.91 99.06)
 		)
 		(stroke
 			(width 0)
@@ -1563,37 +1667,7 @@
 	)
 	(wire
 		(pts
-			(xy 148.59 45.72) (xy 148.59 49.53)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "25c6fc11-be6d-4e76-a8d9-3b44b46ea79d")
-	)
-	(wire
-		(pts
-			(xy 25.4 111.76) (xy 25.4 106.68)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2756bb99-caba-4a39-ae1a-7cd97808c686")
-	)
-	(wire
-		(pts
-			(xy 170.18 106.68) (xy 170.18 111.76)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2942d022-023a-4eb1-984e-3ed0922f29a6")
-	)
-	(wire
-		(pts
-			(xy 67.31 104.14) (xy 80.01 104.14)
+			(xy 82.55 107.95) (xy 69.85 107.95)
 		)
 		(stroke
 			(width 0)
@@ -1623,7 +1697,7 @@
 	)
 	(wire
 		(pts
-			(xy 76.2 99.06) (xy 80.01 99.06)
+			(xy 34.29 105.41) (xy 57.15 105.41)
 		)
 		(stroke
 			(width 0)
@@ -1643,17 +1717,7 @@
 	)
 	(wire
 		(pts
-			(xy 148.59 49.53) (xy 143.51 49.53)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "45e47f6e-034c-40b1-a16f-6e239e041390")
-	)
-	(wire
-		(pts
-			(xy 25.4 101.6) (xy 40.64 101.6)
+			(xy 41.91 102.87) (xy 57.15 102.87)
 		)
 		(stroke
 			(width 0)
@@ -1683,7 +1747,7 @@
 	)
 	(wire
 		(pts
-			(xy 64.77 111.76) (xy 64.77 106.68)
+			(xy 85.09 100.33) (xy 85.09 105.41)
 		)
 		(stroke
 			(width 0)
@@ -1693,7 +1757,7 @@
 	)
 	(wire
 		(pts
-			(xy 133.35 106.68) (xy 133.35 111.76)
+			(xy 139.065 96.52) (xy 139.065 101.6)
 		)
 		(stroke
 			(width 0)
@@ -1703,7 +1767,17 @@
 	)
 	(wire
 		(pts
-			(xy 133.35 93.98) (xy 133.35 99.06)
+			(xy 139.7 107.315) (xy 139.7 112.395)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6b778c5b-0d3e-416c-bcf7-d6cee70f695c")
+	)
+	(wire
+		(pts
+			(xy 139.065 83.82) (xy 139.065 88.9)
 		)
 		(stroke
 			(width 0)
@@ -1723,7 +1797,7 @@
 	)
 	(wire
 		(pts
-			(xy 25.4 88.9) (xy 25.4 90.17)
+			(xy 41.91 90.17) (xy 41.91 91.44)
 		)
 		(stroke
 			(width 0)
@@ -1733,23 +1807,13 @@
 	)
 	(wire
 		(pts
-			(xy 143.51 36.83) (xy 148.59 36.83)
+			(xy 143.51 36.83) (xy 147.955 36.83)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "89b327a0-9b8c-4a30-8587-b2ed3cbf6fdf")
-	)
-	(wire
-		(pts
-			(xy 148.59 45.72) (xy 149.86 45.72)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8a22d6c2-14e7-4f25-96f7-d2f79a6010cd")
 	)
 	(wire
 		(pts
@@ -1773,16 +1837,6 @@
 	)
 	(wire
 		(pts
-			(xy 170.18 93.98) (xy 170.18 99.06)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9e28168c-6197-489d-b636-ba28bf4bd38c")
-	)
-	(wire
-		(pts
 			(xy 36.83 48.26) (xy 36.83 49.53)
 		)
 		(stroke
@@ -1803,7 +1857,7 @@
 	)
 	(wire
 		(pts
-			(xy 25.4 106.68) (xy 40.64 106.68)
+			(xy 85.09 100.33) (xy 69.85 100.33)
 		)
 		(stroke
 			(width 0)
@@ -1833,7 +1887,7 @@
 	)
 	(wire
 		(pts
-			(xy 27.94 104.14) (xy 40.64 104.14)
+			(xy 82.55 102.87) (xy 69.85 102.87)
 		)
 		(stroke
 			(width 0)
@@ -1853,7 +1907,7 @@
 	)
 	(wire
 		(pts
-			(xy 36.83 88.9) (xy 36.83 99.06)
+			(xy 53.34 90.17) (xy 53.34 100.33)
 		)
 		(stroke
 			(width 0)
@@ -1873,7 +1927,7 @@
 	)
 	(wire
 		(pts
-			(xy 64.77 106.68) (xy 80.01 106.68)
+			(xy 85.09 105.41) (xy 69.85 105.41)
 		)
 		(stroke
 			(width 0)
@@ -1883,17 +1937,7 @@
 	)
 	(wire
 		(pts
-			(xy 148.59 36.83) (xy 148.59 40.64)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d282b04f-a58c-4d57-8125-f8315fe62f31")
-	)
-	(wire
-		(pts
-			(xy 36.83 99.06) (xy 40.64 99.06)
+			(xy 53.34 100.33) (xy 57.15 100.33)
 		)
 		(stroke
 			(width 0)
@@ -1913,7 +1957,7 @@
 	)
 	(wire
 		(pts
-			(xy 64.77 88.9) (xy 64.77 90.17)
+			(xy 25.4 95.25) (xy 25.4 96.52)
 		)
 		(stroke
 			(width 0)
@@ -1933,7 +1977,7 @@
 	)
 	(wire
 		(pts
-			(xy 76.2 88.9) (xy 76.2 99.06)
+			(xy 34.29 95.25) (xy 34.29 105.41)
 		)
 		(stroke
 			(width 0)
@@ -2302,7 +2346,7 @@
 		(uuid "0db8cab6-320f-4e6e-8509-7f07cbf308a0")
 	)
 	(label "FAN_2_TACH"
-		(at 67.31 101.6 0)
+		(at 27.94 107.95 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2352,7 +2396,7 @@
 		(uuid "97e33110-3b1b-4359-be6b-a759c0a575b4")
 	)
 	(label "FAN_1_TACH"
-		(at 27.94 101.6 0)
+		(at 44.45 102.87 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2361,39 +2405,29 @@
 		)
 		(uuid "b2fe0cb6-c11e-4572-b448-d2276297d5f9")
 	)
-	(label "CLK_PULLUP"
-		(at 162.56 52.07 180)
+	(label "FAN_2_PWM"
+		(at 82.55 107.95 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right bottom)
 		)
-		(uuid "bc872f19-24a6-4bf2-acc5-e7340f785eeb")
-	)
-	(label "FAN_2_PWM"
-		(at 67.31 104.14 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
 		(uuid "d31b607e-f3c9-4f22-9ae8-988adb746543")
 	)
 	(label "FAN_1_PWM"
-		(at 27.94 104.14 0)
+		(at 82.55 102.87 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "e3fcaf76-f96b-4686-b8ad-1a0f8ffc2fa6")
 	)
 	(hierarchical_label "3V3"
 		(shape input)
-		(at 25.4 88.9 0)
+		(at 41.91 90.17 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2404,7 +2438,7 @@
 	)
 	(hierarchical_label "12V"
 		(shape input)
-		(at 133.35 93.98 0)
+		(at 139.065 83.82 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2415,18 +2449,7 @@
 	)
 	(hierarchical_label "GND"
 		(shape input)
-		(at 170.18 111.76 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "12a8b318-e6f6-42ed-943a-fe4d93cdac26")
-	)
-	(hierarchical_label "GND"
-		(shape input)
-		(at 148.59 40.64 0)
+		(at 147.955 36.83 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2448,18 +2471,7 @@
 	)
 	(hierarchical_label "12V"
 		(shape input)
-		(at 170.18 93.98 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "4223cd9f-4e6f-4563-8560-f1ff694eba34")
-	)
-	(hierarchical_label "12V"
-		(shape input)
-		(at 76.2 88.9 0)
+		(at 34.29 95.25 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2470,7 +2482,7 @@
 	)
 	(hierarchical_label "FAN_ALERT"
 		(shape output)
-		(at 149.86 45.72 0)
+		(at 143.51 49.53 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2478,17 +2490,6 @@
 			(justify left)
 		)
 		(uuid "6be85e32-7113-4725-b825-0fa59a078a63")
-	)
-	(hierarchical_label "GND"
-		(shape input)
-		(at 25.4 111.76 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "6ca7606b-47db-48c6-8fc0-fc8474a35ab0")
 	)
 	(hierarchical_label "FAN_SDA"
 		(shape input)
@@ -2523,6 +2524,17 @@
 		)
 		(uuid "a4b9bcc6-537d-4350-b021-00b185e3aa55")
 	)
+	(hierarchical_label "GND"
+		(shape input)
+		(at 139.7 125.095 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "a708029e-faee-4b27-b488-5dd0ec28180b")
+	)
 	(hierarchical_label "3V3"
 		(shape input)
 		(at 58.42 26.67 0)
@@ -2534,9 +2546,20 @@
 		)
 		(uuid "aa00f2d0-fe13-4d81-8f4d-c0dba01a39a9")
 	)
+	(hierarchical_label "12V"
+		(shape input)
+		(at 139.7 107.315 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "abeeb78a-7c30-4202-b1df-05aa9c4458bd")
+	)
 	(hierarchical_label "GND"
 		(shape input)
-		(at 133.35 111.76 0)
+		(at 139.065 101.6 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2558,7 +2581,7 @@
 	)
 	(hierarchical_label "GND"
 		(shape input)
-		(at 64.77 111.76 0)
+		(at 85.09 105.41 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2569,7 +2592,7 @@
 	)
 	(hierarchical_label "3V3"
 		(shape input)
-		(at 64.77 88.9 0)
+		(at 25.4 95.25 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2591,7 +2614,7 @@
 	)
 	(hierarchical_label "12V"
 		(shape input)
-		(at 36.83 88.9 0)
+		(at 53.34 90.17 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2601,8 +2624,8 @@
 		(uuid "fc61f887-66aa-4aa8-aee3-248a9feab905")
 	)
 	(symbol
-		(lib_id "Connector_Generic:Conn_01x04")
-		(at 85.09 101.6 0)
+		(lib_id "Diode:C3D25170H")
+		(at 139.7 116.205 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2610,10 +2633,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "070bf8a4-7759-434a-8807-ccd4fac3fff3")
-		(property "Reference" "FAN2"
-			(at 87.63 101.5999 0)
+		(uuid "1f538f29-096a-4026-8928-bffb7d54e6e8")
+		(property "Reference" "D36"
+			(at 142.24 113.665 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2623,8 +2645,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Conn_01x04"
-			(at 87.63 104.1399 0)
+		(property "Value" "VSSAF522-M3/H"
+			(at 141.986 116.967 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2634,8 +2656,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "LHRS_Connectors:Molex_Nano-Fit_105309-xx04_1x04_P2.50mm_Vertical"
-			(at 85.09 101.6 0)
+		(property "Footprint" "LHRS_Passives:SODFL5226X100N"
+			(at 135.255 116.205 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2645,8 +2667,8 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
-			(at 85.09 101.6 0)
+		(property "Datasheet" "https://www.mouser.com/ProductDetail/Vishay-General-Semiconductor/VSSAF522-M3-H?qs=UkDUCjYnTB00gpgD%2Fb%2Fw%252BA%3D%3D"
+			(at 139.7 116.205 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2656,8 +2678,8 @@
 				)
 			)
 		)
-		(property "Description" "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 85.09 101.6 0)
+		(property "Description" ""
+			(at 139.7 116.205 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2667,8 +2689,8 @@
 				)
 			)
 		)
-		(property "P/N" "105313-1104 "
-			(at 85.09 101.6 0)
+		(property "Manufactuerer" "Vishay General Semiconductor "
+			(at 139.7 116.205 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2678,22 +2700,71 @@
 				)
 			)
 		)
-		(pin "4"
-			(uuid "6e82b7fb-63d3-4c05-8a8b-0730b438d900")
+		(property "P/N" "VSSAF522-M3/H"
+			(at 139.7 116.205 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
-		(pin "2"
-			(uuid "83d73415-9310-4cfb-a415-058190f4c42f")
+		(property "LCSC" "C6326606"
+			(at 142.24 113.665 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC P/N" "C6326606 "
+			(at 139.7 116.205 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 139.7 116.205 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
+			(at 139.7 116.205 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
-			(uuid "9ea50a3c-7c8a-4e16-ae86-8e395d5c0560")
+			(uuid "c6b75dc3-cb86-4ec4-97a8-fc21cfed3267")
 		)
-		(pin "3"
-			(uuid "ca7a1372-73e6-46d1-a7b9-1ebbbde46c97")
+		(pin "2"
+			(uuid "ad1ddd03-4403-4d63-b9ec-99e0fbfb4b1d")
 		)
 		(instances
 			(project "PS-BPSLeader"
 				(path "/d4a4ed4f-0983-4aef-b212-0e3284ab3963/975a5890-d31b-4bf8-8164-e98394116f83"
-					(reference "FAN2")
+					(reference "D36")
 					(unit 1)
 				)
 			)
@@ -2711,7 +2782,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "237996d5-118c-475c-9227-c26112274e3e")
-		(property "Reference" "R85"
+		(property "Reference" "R71"
 			(at 82.55 29.2099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2810,6 +2881,28 @@
 				)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 85.09 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
+			(at 85.09 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "e6f0ce55-bcf6-4bed-abd3-a2986dd636b5")
 		)
@@ -2819,7 +2912,7 @@
 		(instances
 			(project "PS-BPSLeader"
 				(path "/d4a4ed4f-0983-4aef-b212-0e3284ab3963/975a5890-d31b-4bf8-8164-e98394116f83"
-					(reference "R85")
+					(reference "R71")
 					(unit 1)
 				)
 			)
@@ -2836,7 +2929,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "249415ec-a565-4373-867e-b4e8e60ae231")
-		(property "Reference" "C48"
+		(property "Reference" "C40"
 			(at 43.688 48.514 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2944,6 +3037,28 @@
 				)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 41.91 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
+			(at 41.91 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "a9ea795c-7afa-4256-9185-f4cc9f3a830d")
 		)
@@ -2953,7 +3068,7 @@
 		(instances
 			(project "PS-BPSLeader"
 				(path "/d4a4ed4f-0983-4aef-b212-0e3284ab3963/975a5890-d31b-4bf8-8164-e98394116f83"
-					(reference "C48")
+					(reference "C40")
 					(unit 1)
 				)
 			)
@@ -2971,7 +3086,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "32a5653e-1cdf-4c7c-9540-fb8227c5613f")
-		(property "Reference" "R83"
+		(property "Reference" "R73"
 			(at 60.96 31.7499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3070,6 +3185,28 @@
 				)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 58.42 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
+			(at 58.42 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "5ee37175-83cd-4de6-b87b-e85e12939690")
 		)
@@ -3079,7 +3216,7 @@
 		(instances
 			(project "PS-BPSLeader"
 				(path "/d4a4ed4f-0983-4aef-b212-0e3284ab3963/975a5890-d31b-4bf8-8164-e98394116f83"
-					(reference "R83")
+					(reference "R73")
 					(unit 1)
 				)
 			)
@@ -3087,7 +3224,7 @@
 	)
 	(symbol
 		(lib_id "Diode:C3D25170H")
-		(at 133.35 102.87 270)
+		(at 139.065 92.71 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3096,8 +3233,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5b8fad4c-c86e-4553-a66e-44528c0df562")
-		(property "Reference" "D21"
-			(at 135.89 100.33 90)
+		(property "Reference" "D35"
+			(at 141.605 90.17 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3108,7 +3245,7 @@
 			)
 		)
 		(property "Value" "VSSAF522-M3/H"
-			(at 135.636 103.632 90)
+			(at 141.351 93.472 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3119,7 +3256,7 @@
 			)
 		)
 		(property "Footprint" "LHRS_Passives:SODFL5226X100N"
-			(at 128.905 102.87 0)
+			(at 134.62 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3130,7 +3267,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.mouser.com/ProductDetail/Vishay-General-Semiconductor/VSSAF522-M3-H?qs=UkDUCjYnTB00gpgD%2Fb%2Fw%252BA%3D%3D"
-			(at 133.35 102.87 0)
+			(at 139.065 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3141,7 +3278,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 133.35 102.87 0)
+			(at 139.065 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3152,7 +3289,7 @@
 			)
 		)
 		(property "Manufactuerer" "Vishay General Semiconductor "
-			(at 133.35 102.87 90)
+			(at 139.065 92.71 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3163,7 +3300,7 @@
 			)
 		)
 		(property "P/N" "VSSAF522-M3/H"
-			(at 133.35 102.87 90)
+			(at 139.065 92.71 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3174,7 +3311,7 @@
 			)
 		)
 		(property "LCSC" "C6326606"
-			(at 135.89 100.33 0)
+			(at 141.605 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3185,7 +3322,29 @@
 			)
 		)
 		(property "LCSC P/N" "C6326606 "
-			(at 133.35 102.87 90)
+			(at 139.065 92.71 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 139.065 92.71 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
+			(at 139.065 92.71 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3204,15 +3363,15 @@
 		(instances
 			(project "PS-BPSLeader"
 				(path "/d4a4ed4f-0983-4aef-b212-0e3284ab3963/975a5890-d31b-4bf8-8164-e98394116f83"
-					(reference "D21")
+					(reference "D35")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "Connector_Generic:Conn_01x04")
-		(at 45.72 101.6 0)
+		(lib_id "Connector_Generic:Conn_02x04_Counter_Clockwise")
+		(at 62.23 102.87 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3221,31 +3380,29 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "60106b0a-aceb-414b-a953-9a7d4b18c43b")
-		(property "Reference" "FAN1"
-			(at 48.26 101.5999 0)
+		(uuid "5bc07aae-2353-4520-b69b-2d3abb9ba43d")
+		(property "Reference" "J14"
+			(at 63.5 93.98 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Value" "Conn_01x04"
-			(at 48.26 104.1399 0)
+		(property "Value" "BMSL_FANS"
+			(at 63.5 96.52 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Footprint" "LHRS_Connectors:Molex_Nano-Fit_105309-xx04_1x04_P2.50mm_Vertical"
-			(at 45.72 101.6 0)
+		(property "Footprint" "LHRS_Connectors:Molex_Nano-Fit_105310-xx08_2x04_P2.50mm_Vertical"
+			(at 62.23 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3256,7 +3413,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 45.72 101.6 0)
+			(at 62.23 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3266,8 +3423,8 @@
 				)
 			)
 		)
-		(property "Description" "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 45.72 101.6 0)
+		(property "Description" "Generic connector, double row, 02x04, counter clockwise pin numbering scheme (similar to DIP package numbering), script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 62.23 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3277,33 +3434,34 @@
 				)
 			)
 		)
-		(property "P/N" "105313-1104 "
-			(at 45.72 101.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
+		(pin "7"
+			(uuid "df595b04-7411-484c-a6ef-7654e82dadc7")
 		)
-		(pin "4"
-			(uuid "31206e07-2e72-4dac-ac29-5c64a39b2186")
-		)
-		(pin "2"
-			(uuid "6ea7ce78-51c6-4747-a983-a342866bcc5e")
+		(pin "8"
+			(uuid "93893c52-0edd-4cc7-a3c2-b6862ba1b743")
 		)
 		(pin "1"
-			(uuid "db939897-969c-49e0-af6e-23f2d9967e28")
+			(uuid "fe80110f-2ee4-40df-9daf-7b0965ec875b")
+		)
+		(pin "4"
+			(uuid "cb74738d-cec2-4236-913a-acdb6b6c8adf")
 		)
 		(pin "3"
-			(uuid "33ea001a-51aa-43c9-b258-c1803b2d3cca")
+			(uuid "42b20494-0396-4d5e-9db4-a54aeb6b96ff")
+		)
+		(pin "2"
+			(uuid "ae62986a-01a0-45bc-922a-22da9bebea43")
+		)
+		(pin "6"
+			(uuid "d978a137-e801-4ba3-be7f-839fffaa9b76")
+		)
+		(pin "5"
+			(uuid "d01328b2-c4e3-4b8e-90d1-21b9fa2a5351")
 		)
 		(instances
 			(project "PS-BPSLeader"
 				(path "/d4a4ed4f-0983-4aef-b212-0e3284ab3963/975a5890-d31b-4bf8-8164-e98394116f83"
-					(reference "FAN1")
+					(reference "J14")
 					(unit 1)
 				)
 			)
@@ -3321,7 +3479,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6cac9662-3280-4c53-b879-436dee9ec602")
-		(property "Reference" "U9"
+		(property "Reference" "U6"
 			(at 118.11 26.67 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3420,6 +3578,28 @@
 				)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 92.71 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
+			(at 92.71 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "8"
 			(uuid "989770a6-5034-4d92-bc52-85749205c8d8")
 		)
@@ -3474,132 +3654,7 @@
 		(instances
 			(project "PS-BPSLeader"
 				(path "/d4a4ed4f-0983-4aef-b212-0e3284ab3963/975a5890-d31b-4bf8-8164-e98394116f83"
-					(reference "U9")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Diode:C3D25170H")
-		(at 170.18 102.87 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "6dedad32-2652-4596-ae99-4fa52c767c73")
-		(property "Reference" "D22"
-			(at 172.72 100.33 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "VSSAF522-M3/H"
-			(at 172.466 103.632 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "LHRS_Passives:SODFL5226X100N"
-			(at 165.735 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.mouser.com/ProductDetail/Vishay-General-Semiconductor/VSSAF522-M3-H?qs=UkDUCjYnTB00gpgD%2Fb%2Fw%252BA%3D%3D"
-			(at 170.18 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 170.18 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufactuerer" "Vishay General Semiconductor "
-			(at 170.18 102.87 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "P/N" "VSSAF522-M3/H"
-			(at 170.18 102.87 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C6326606"
-			(at 172.72 100.33 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC P/N" "C6326606 "
-			(at 170.18 102.87 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "f86aabf7-e1da-4769-a8e3-b61f988b991f")
-		)
-		(pin "2"
-			(uuid "f592da13-867d-4fd9-b6c7-108e4985b6c9")
-		)
-		(instances
-			(project "PS-BPSLeader"
-				(path "/d4a4ed4f-0983-4aef-b212-0e3284ab3963/975a5890-d31b-4bf8-8164-e98394116f83"
-					(reference "D22")
+					(reference "U6")
 					(unit 1)
 				)
 			)
@@ -3617,7 +3672,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "737ce2ec-4c21-43ea-90ff-803b13add4e4")
-		(property "Reference" "R86"
+		(property "Reference" "R72"
 			(at 92.71 29.2099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3716,6 +3771,28 @@
 				)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 90.17 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
+			(at 90.17 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "287319bc-a302-4b29-818a-e254bc0450a2")
 		)
@@ -3725,7 +3802,7 @@
 		(instances
 			(project "PS-BPSLeader"
 				(path "/d4a4ed4f-0983-4aef-b212-0e3284ab3963/975a5890-d31b-4bf8-8164-e98394116f83"
-					(reference "R86")
+					(reference "R72")
 					(unit 1)
 				)
 			)
@@ -3743,7 +3820,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "94c79ddc-957a-4d77-8b97-10bf75f04b27")
-		(property "Reference" "R87"
+		(property "Reference" "R74"
 			(at 168.91 44.4499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3842,6 +3919,28 @@
 				)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 166.37 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
+			(at 166.37 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "ec159666-182c-4d69-bec9-1f3512b4fd50")
 		)
@@ -3851,7 +3950,7 @@
 		(instances
 			(project "PS-BPSLeader"
 				(path "/d4a4ed4f-0983-4aef-b212-0e3284ab3963/975a5890-d31b-4bf8-8164-e98394116f83"
-					(reference "R87")
+					(reference "R74")
 					(unit 1)
 				)
 			)
@@ -3859,7 +3958,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 25.4 93.98 0)
+		(at 41.91 95.25 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3869,8 +3968,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a39b5d80-3702-42f4-8da7-be3e61d64929")
-		(property "Reference" "R82"
-			(at 27.94 92.7099 0)
+		(property "Reference" "R75"
+			(at 44.45 93.9799 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3881,7 +3980,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 27.94 95.2499 0)
+			(at 44.45 96.5199 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3892,7 +3991,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
-			(at 23.622 93.98 90)
+			(at 40.132 95.25 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3903,7 +4002,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 25.4 93.98 0)
+			(at 41.91 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3914,7 +4013,7 @@
 			)
 		)
 		(property "Description" "-- mixed values --"
-			(at 25.4 93.98 0)
+			(at 41.91 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3925,7 +4024,7 @@
 			)
 		)
 		(property "Manufactuerer" "-- mixed values --"
-			(at 25.4 93.98 0)
+			(at 41.91 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3936,7 +4035,7 @@
 			)
 		)
 		(property "P/N" "CR0603-FX-1002ELF "
-			(at 25.4 93.98 0)
+			(at 41.91 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3947,7 +4046,7 @@
 			)
 		)
 		(property "LCSC" "-- mixed values --"
-			(at 27.94 92.7099 0)
+			(at 44.45 93.9799 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3958,7 +4057,29 @@
 			)
 		)
 		(property "LCSC P/N" "C25804 "
-			(at 25.4 93.98 0)
+			(at 41.91 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 41.91 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
+			(at 41.91 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3977,7 +4098,7 @@
 		(instances
 			(project "PS-BPSLeader"
 				(path "/d4a4ed4f-0983-4aef-b212-0e3284ab3963/975a5890-d31b-4bf8-8164-e98394116f83"
-					(reference "R82")
+					(reference "R75")
 					(unit 1)
 				)
 			)
@@ -3994,7 +4115,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c53e7cfc-a8b0-4e82-a938-2c49318b3b57")
-		(property "Reference" "C47"
+		(property "Reference" "C39"
 			(at 33.02 44.958 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4102,6 +4223,28 @@
 				)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 36.83 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
+			(at 36.83 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "d3764ab3-48e4-4211-ab8e-835e71557a45")
 		)
@@ -4111,7 +4254,7 @@
 		(instances
 			(project "PS-BPSLeader"
 				(path "/d4a4ed4f-0983-4aef-b212-0e3284ab3963/975a5890-d31b-4bf8-8164-e98394116f83"
-					(reference "C47")
+					(reference "C39")
 					(unit 1)
 				)
 			)
@@ -4119,7 +4262,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 64.77 93.98 0)
+		(at 25.4 100.33 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4129,8 +4272,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f2f756f6-efb4-421a-b654-08b5269afeff")
-		(property "Reference" "R84"
-			(at 67.31 92.7099 0)
+		(property "Reference" "R76"
+			(at 27.94 99.0599 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4141,7 +4284,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 67.31 95.2499 0)
+			(at 27.94 101.5999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4152,7 +4295,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
-			(at 62.992 93.98 90)
+			(at 23.622 100.33 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4163,7 +4306,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 64.77 93.98 0)
+			(at 25.4 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4174,7 +4317,7 @@
 			)
 		)
 		(property "Description" "-- mixed values --"
-			(at 64.77 93.98 0)
+			(at 25.4 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4185,7 +4328,7 @@
 			)
 		)
 		(property "Manufactuerer" "-- mixed values --"
-			(at 64.77 93.98 0)
+			(at 25.4 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4196,7 +4339,7 @@
 			)
 		)
 		(property "P/N" "CR0603-FX-1002ELF "
-			(at 64.77 93.98 0)
+			(at 25.4 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4207,7 +4350,7 @@
 			)
 		)
 		(property "LCSC" "-- mixed values --"
-			(at 67.31 92.7099 0)
+			(at 27.94 99.0599 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4218,7 +4361,29 @@
 			)
 		)
 		(property "LCSC P/N" "C25804 "
-			(at 64.77 93.98 0)
+			(at 25.4 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 25.4 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
+			(at 25.4 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4237,7 +4402,7 @@
 		(instances
 			(project "PS-BPSLeader"
 				(path "/d4a4ed4f-0983-4aef-b212-0e3284ab3963/975a5890-d31b-4bf8-8164-e98394116f83"
-					(reference "R84")
+					(reference "R76")
 					(unit 1)
 				)
 			)

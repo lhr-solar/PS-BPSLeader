@@ -28468,7 +28468,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "11fc3897-418c-456a-8fd5-75858f7bdad9")
-		(property "Reference" "C21"
+		(property "Reference" "C20"
 			(at 88.265 75.565 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28567,6 +28567,28 @@
 				)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 85.725 76.835 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
+			(at 85.725 76.835 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "62490040-1afe-4ec9-9fdd-5ae650351c74")
 		)
@@ -28588,7 +28610,7 @@
 			)
 			(project "PS-BPSLeader"
 				(path "/d4a4ed4f-0983-4aef-b212-0e3284ab3963/5da56964-fa04-4fec-bdfe-c6acfeda5c9a/b53616f8-f3a9-4a42-a33c-3ef3f96bd2e0"
-					(reference "C21")
+					(reference "C20")
 					(unit 1)
 				)
 			)
@@ -28681,6 +28703,28 @@
 				)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 206.375 57.785 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
+			(at 206.375 57.785 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "3"
 			(uuid "f8aeff27-2385-46f7-be0a-fae24bcf9200")
 		)
@@ -28710,7 +28754,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "31432a1f-a166-4c6a-840a-10a25b41860b")
-		(property "Reference" "R21"
+		(property "Reference" "R18"
 			(at 188.595 81.915 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28785,6 +28829,28 @@
 				)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 188.595 86.995 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
+			(at 188.595 86.995 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "86d33648-15d7-4302-99c9-26ba60e42db7")
 		)
@@ -28812,7 +28878,7 @@
 			)
 			(project "PS-BPSLeader"
 				(path "/d4a4ed4f-0983-4aef-b212-0e3284ab3963/5da56964-fa04-4fec-bdfe-c6acfeda5c9a/b53616f8-f3a9-4a42-a33c-3ef3f96bd2e0"
-					(reference "R21")
+					(reference "R18")
 					(unit 1)
 				)
 			)
@@ -28883,6 +28949,28 @@
 				)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 227.965 86.995 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
+			(at 227.965 86.995 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "f1ec1902-e105-4b87-9a53-3c130be47f4d")
 		)
@@ -28927,7 +29015,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7484bcdc-1ddf-4a31-9ac2-deff0b8d2fc5")
-		(property "Reference" "C22"
+		(property "Reference" "C21"
 			(at 100.203 75.565 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29026,6 +29114,28 @@
 				)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 97.155 76.835 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
+			(at 97.155 76.835 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "85aa2bda-d2f7-4634-9149-c3a03f575c6e")
 		)
@@ -29047,7 +29157,7 @@
 			)
 			(project "PS-BPSLeader"
 				(path "/d4a4ed4f-0983-4aef-b212-0e3284ab3963/5da56964-fa04-4fec-bdfe-c6acfeda5c9a/b53616f8-f3a9-4a42-a33c-3ef3f96bd2e0"
-					(reference "C22")
+					(reference "C21")
 					(unit 1)
 				)
 			)
@@ -29064,7 +29174,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8bc6d0f8-90a9-4a3e-bd4c-4f1d37db40e4")
-		(property "Reference" "C20"
+		(property "Reference" "C19"
 			(at 77.343 75.565 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29163,6 +29273,28 @@
 				)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 74.295 76.835 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
+			(at 74.295 76.835 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "931d7d00-34c0-432f-b957-5973964ff07a")
 		)
@@ -29190,7 +29322,7 @@
 			)
 			(project "PS-BPSLeader"
 				(path "/d4a4ed4f-0983-4aef-b212-0e3284ab3963/5da56964-fa04-4fec-bdfe-c6acfeda5c9a/b53616f8-f3a9-4a42-a33c-3ef3f96bd2e0"
-					(reference "C20")
+					(reference "C19")
 					(unit 1)
 				)
 			)
@@ -29208,7 +29340,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "abf1395d-f25a-45f6-9440-aefde4a7173b")
-		(property "Reference" "C23"
+		(property "Reference" "C22"
 			(at 205.105 89.5349 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29307,6 +29439,28 @@
 				)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 201.295 90.805 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
+			(at 201.295 90.805 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "ac3e70ad-e9e7-4abb-9c6d-eebe4a37e41d")
 		)
@@ -29316,7 +29470,7 @@
 		(instances
 			(project "PS-BPSLeader"
 				(path "/d4a4ed4f-0983-4aef-b212-0e3284ab3963/5da56964-fa04-4fec-bdfe-c6acfeda5c9a/b53616f8-f3a9-4a42-a33c-3ef3f96bd2e0"
-					(reference "C23")
+					(reference "C22")
 					(unit 1)
 				)
 			)
@@ -29460,6 +29614,28 @@
 				)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 123.825 73.025 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
+			(at 123.825 73.025 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "7"
 			(uuid "5ae7fc49-6119-4010-90ad-c1a26356fa4e")
 		)
@@ -29504,7 +29680,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d3dc1093-5927-44fd-b183-035a11ec5677")
-		(property "Reference" "R22"
+		(property "Reference" "R19"
 			(at 213.995 81.915 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29579,6 +29755,28 @@
 				)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 213.995 86.995 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
+			(at 213.995 86.995 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "9bcdf47c-1070-4824-954d-f11fc9f517da")
 		)
@@ -29600,7 +29798,7 @@
 			)
 			(project "PS-BPSLeader"
 				(path "/d4a4ed4f-0983-4aef-b212-0e3284ab3963/5da56964-fa04-4fec-bdfe-c6acfeda5c9a/b53616f8-f3a9-4a42-a33c-3ef3f96bd2e0"
-					(reference "R22")
+					(reference "R19")
 					(unit 1)
 				)
 			)
